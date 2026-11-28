@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="ring" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3fb950"/>
+      <stop offset=".55" stop-color="#8b7cff"/>
+      <stop offset="1" stop-color="#f0386b"/>
+    </linearGradient>
+  </defs>
+  <circle cx="32" cy="32" r="32" fill="url(#ring)"/>
+  <circle cx="32" cy="32" r="27" fill="#0d1117"/>
+  <text x="32" y="33" text-anchor="middle" dominant-baseline="central" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="24" font-weight="800" letter-spacing="-1" fill="#e6edf3">UÖ</text>
+</svg>
